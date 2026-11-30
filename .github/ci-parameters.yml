@@ -38,6 +38,11 @@
 # Reads one unskimmed Z->mumu file in full twice: 2h20 + 2h50 at fraction 1.
 13-TeV-examples/uproot_python/detector_acceptance_and_efficiency.ipynb:
   fraction: 0.1
+# At fraction 1, one 158 MB data file took 1h45 to read, and the main loop was
+# still on its second data file after 6h. `fraction` also limits the
+# single-file exploration cells.
+13-TeV-examples/uproot_python/HbbAnalysis.ipynb:
+  fraction: 0.02
 
 # Slow (>1h) on full data
 13-TeV-examples/uproot_python/NCB.ipynb:
