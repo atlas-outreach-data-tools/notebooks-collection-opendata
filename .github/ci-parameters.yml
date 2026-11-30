@@ -42,7 +42,7 @@
 # still on its second data file after 6h. `fraction` also limits the
 # single-file exploration cells.
 13-TeV-examples/uproot_python/HbbAnalysis.ipynb:
-  fraction: 0.02
+  fraction: 0.2
 
 # Slow (>1h) on full data
 13-TeV-examples/uproot_python/NCB.ipynb:
