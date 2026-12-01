@@ -7,12 +7,10 @@ WORKDIR /opt/app
 # Copy the environment.yml file into the container
 COPY binder/environment.yml .
 
-# Install mamba
-RUN conda install -n base -c conda-forge mamba && \
-    conda clean -afy
-
-# Use mamba to update environment
-RUN mamba env update -n base -f environment.yml && \
+# Update the environment with conda (libmamba solver), not mamba: the solve can
+# replace mamba's own build, and a running mamba then fails at its pip step
+# ("/opt/conda/bin/mamba (deleted)").
+RUN conda env update -n base -f environment.yml && \
     conda clean -afy && \
     rm -rf /opt/conda/pkgs/*
 
