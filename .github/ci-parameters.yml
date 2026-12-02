@@ -28,5 +28,15 @@
   fraction: 0.2
 13-TeV-examples/uproot_python/HbbAnalysis.ipynb:
   fraction: 0.2
+13-TeV-examples/uproot_python/ttZ_ML_from_root.ipynb:
+  fraction: 0.2
+13-TeV-examples/uproot_python/Find_the_Z.ipynb:
+  fraction: 0.2
+13-TeV-examples/uproot_python/GravitonAnalysis.ipynb:
+  fraction: 0.2
+13-TeV-examples/uproot_python/HZZ_BDT_demo.ipynb:
+  fraction: 0.2
+13-TeV-examples/uproot_python/HZZ_NeuralNet_demo.ipynb:
+  fraction: 0.2
 13-TeV-examples/uproot_python/NCB.ipynb:
   stop_early: 1000
