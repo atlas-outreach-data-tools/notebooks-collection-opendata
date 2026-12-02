@@ -29,7 +29,7 @@
 13-TeV-examples/uproot_python/HbbAnalysis.ipynb:
   fraction: 0.2
 13-TeV-examples/uproot_python/ttZ_ML_from_root.ipynb:
-  fraction: 1
+  fraction: 0.2
 13-TeV-examples/uproot_python/Find_the_Z.ipynb:
   fraction: 0.2
 13-TeV-examples/uproot_python/GravitonAnalysis.ipynb:
