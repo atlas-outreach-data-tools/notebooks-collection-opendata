@@ -2,7 +2,16 @@
 name: Create and publish a Docker image
 
 on:
+  # PRs build and push a sha-tagged image only
   pull_request:
+    branches:
+      - 'main'
+    paths:
+      - 'Dockerfile'
+      - 'binder/environment.yml'
+      - '.github/workflows/docker_push.yml'
+  # Merges to main also update the `latest` tag
+  push:
     branches:
       - 'main'
     paths:
@@ -42,7 +51,7 @@ jobs:
         uses: docker/metadata-action@v6.2.0
         with:
           flavor: |
-            latest=true
+            latest=${{ github.event_name == 'push' && github.ref == 'refs/heads/main' }}
           tags: |
             type=sha
           images: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
