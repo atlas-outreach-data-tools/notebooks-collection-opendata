@@ -5,7 +5,13 @@ dependencies:
   - libmamba>=2.0.4
   # Keep in line with the Python version of the base image in the Dockerfile.
   - python=3.13
-  - root_base>=6.32.2
+  # 6.40: xRooFit draws of HistFactory models integrate the binned shapes
+  # numerically and never converge (for-research/public-likelihoods hangs).
+  - root_base=6.36
+  # Without these, the solve for root_base 6.36 can pick gxx 7.5, whose headers
+  # are too old for ROOT's interpreter ("header 'compare' not found").
+  - gcc_impl_linux-64=14
+  - gxx_impl_linux-64=14
   # Packages with compiled code built against NumPy are installed with conda,
   # so that conda keeps them consistent with the NumPy it installs. 
   - numpy>=2.2
