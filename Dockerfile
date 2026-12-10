@@ -1,5 +1,5 @@
 # Keep the Python version in line with binder/environment.yml.
-FROM quay.io/jupyter/scipy-notebook:python-3.13.18
+FROM quay.io/jupyter/scipy-notebook:python-3.14.10
 LABEL author="ATLAS Open Data Team @ CERN 2024"
 LABEL maintainer="Giovanni Guerrieri - giovanni.guerrieri@cern.ch"
 WORKDIR /opt/app
