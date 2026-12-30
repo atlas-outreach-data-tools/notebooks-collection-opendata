@@ -3,7 +3,7 @@ matplotlib
 tqdm
 xrootd
 zstandard
-uproot==5.1.2
+uproot==5.7.5
 awkward==2.5.0
 vector==1.1.1
 atlasopenmagic
